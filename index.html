@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Downhill Rider — Mountain Bike Game</title>
+    <meta name="description" content="Ride endless hills, hit kickers, pull backflips and tricks, and bomb down mountain trails in 3D." />
+    <meta property="og:title" content="Downhill Rider — Mountain Bike Game" />
+    <meta property="og:description" content="Ride endless hills, hit kickers, pull backflips and tricks, and bomb down mountain trails in 3D." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <script>
+      // Runtime constraint: HMR is disabled in preview, suppress WebSocket handshake errors
+      window.addEventListener('unhandledrejection', function(event) {
+        if (event && event.reason) {
+          var msg = String(event.reason.message || event.reason);
+          if (msg.includes('WebSocket') || msg.includes('ws') || msg.includes('closed without opened') || msg.includes('vite')) {
+            event.preventDefault();
+          }
+        }
+      });
+      window.addEventListener('error', function(event) {
+        var msg = String(event.message || (event.error && event.error.message) || '');
+        if (msg.includes('WebSocket') || msg.includes('ws') || msg.includes('closed without opened') || msg.includes('vite') || msg.includes('@vite')) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      }, true);
+    </script>
+  </head>
+  <body class="bg-background text-foreground antialiased overflow-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

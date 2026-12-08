@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: #d6e2e8;
+    --foreground: #22292f;
+    --overlay: rgba(28, 34, 40, 0.55);
+    --card: #f9f7f4;
+    --card-foreground: #1c2228;
+    --primary: #d95325;
+    --primary-hover: #c44519;
+    --primary-foreground: #ffffff;
+    --secondary: #e8ecf0;
+    --secondary-foreground: #22292f;
+    --muted: #e4e9ee;
+    --muted-foreground: #5a6874;
+    --border: #cad3db;
+  }
+
+  body {
+    font-family: 'Barlow', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Bebas Neue', Impact, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.panel {
+  border-radius: calc(var(--radius) + 8px);
+  background-color: var(--card);
+  padding: 1.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.btn-ride {
+  border-radius: calc(var(--radius) + 4px);
+  background-color: var(--primary);
+  padding-left: 1.75rem;
+  padding-right: 1.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.12em;
+  color: var(--primary-foreground);
+  transition: all 0.15s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  text-transform: uppercase;
+}
+.btn-ride:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -4px rgba(217, 83, 37, 0.4);
+}
+.btn-ride:active {
+  transform: translateY(1px);
+}
+
+.ctrl {
+  height: 3.75rem;
+  width: 3.75rem;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 9999px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  color: var(--foreground);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: pointer;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.08s ease, background-color 0.1s ease;
+}
+.ctrl:hover {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+.ctrl:active {
+  transform: scale(0.92);
+  background-color: #ffffff;
+}
+.ctrl-go {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+.ctrl-go:hover {
+  background-color: var(--primary-hover);
+}

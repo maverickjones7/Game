@@ -1,0 +1,8 @@
+{
+  "name": "Downhill Rider — Mountain Bike Game",
+  "description": "Ride endless hills, hit kickers, pull backflips and tricks, and bomb down mountain trails in 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
